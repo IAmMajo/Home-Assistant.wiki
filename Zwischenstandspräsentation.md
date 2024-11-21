@@ -21,5 +21,7 @@ and https://github.com/hacs/action must pass
 * Repository owner submits PR for review
 
 ## Home Assistant
-* 20 minimum requirements
+* 4 scaled tiers, bronze, silver, gold, platinum
+* integration must fulfill all rules of that tier and the tiers below
+* 20 rules must be fulfilled to reach bronze tier
 * https://developers.home-assistant.io/docs/core/integration-quality-scale/
