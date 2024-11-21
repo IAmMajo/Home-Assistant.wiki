@@ -7,9 +7,6 @@ Inhalte:
 
 # Integration publishing requirements
 
-## Home Assistant
-* dasdaw
-
 ## HACS
 ### For custom repositories
 * Public GitHub repository
@@ -22,3 +19,7 @@ Inhalte:
 and https://github.com/hacs/action must pass
 * CI checks must pass
 * Repository owner submits PR for review
+
+## Home Assistant
+* 20 minimum requirements
+* https://developers.home-assistant.io/docs/core/integration-quality-scale/
