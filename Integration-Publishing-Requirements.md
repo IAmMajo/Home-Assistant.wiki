@@ -2,11 +2,11 @@
 * dasdaw
 
 ## HACS
-# For custom repositories
+### For custom repositories
 * Public GitHub repository
 * Helpful description, topics, and README
 * Valid hacs.json manifest file
-# For default repositories
+### For default repositories
 * All of the above
 * Integration must not override any core integrations
 * https://github.com/home-assistant/actions#hassfest
