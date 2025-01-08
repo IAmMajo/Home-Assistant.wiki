@@ -18,8 +18,9 @@ Eine API Request sieht zum Beispiel so aus:
 Diese Request schaltet ein Licht an
 
 ### Sicherheit
-Jede API Request muss einen `Long-Lived Access Token` enthalten. Diese Tokens können in der Weboberfläche von Home Assistant verwaltet werden.
-Weiterhin sollte der Port, über den die API erreichbar ist nicht exposed sein. Wenn ein Zugriff von außerhalb des Heimnetzwerks erwünscht ist, sollte das mit VPN Lösungen wie [WireGuard](https://www.wireguard.com/) ermöglicht werden.
+Jede API Request muss einen `Long-Lived Access Token` enthalten. Der Token stellt sicher, dass nicht jeder einfach Befehle an den Home Assistant schicken kann. Diese Tokens können in der Weboberfläche von Home Assistant verwaltet werden.
+>[!CAUTION]
+>Weiterhin sollte der Port, über den die API erreichbar ist nicht exposed sein. Wenn ein Zugriff von außerhalb des Heimnetzwerks erwünscht ist, sollte das mit VPN Lösungen wie [WireGuard](https://www.wireguard.com/) ermöglicht werden.
 
 ### Fazit
 In den meißten Fällen sollte die Home Assistant API kein Sicherheitsrisiko darstellen. Die Integration ist standardmäßig deaktiviert und kann nur durch das manuelle editieren einer Konfigurationsdatei aktiviert werden. Solange user vertrauensvoll mit ihren API Tokens umgehen und den Port nicht Freigeben scheint ein Angriff unmöglich.
