@@ -13,5 +13,6 @@ Eine API Request sieht zum Beispiel so aus:
   headers:
     authorization: 'Bearer TOKEN'
     content-type: 'application/json'
-  payload: '{"state":"on"}'```
+  payload: '{"state":"on"}'
+```
 Diese Request schaltet ein Licht an
