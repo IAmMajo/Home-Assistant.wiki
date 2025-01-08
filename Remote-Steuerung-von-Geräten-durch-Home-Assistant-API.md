@@ -16,3 +16,7 @@ Eine API Request sieht zum Beispiel so aus:
   payload: '{"state":"on"}'
 ```
 Diese Request schaltet ein Licht an
+
+### Sicherheit
+Jede API Request muss einen `Long-Lived Access Token` enthalten. Diese Token können in der Weboberfläche von Home Assistant verwaltet werden.
+Weiterhin sollte der Port, über den die API erreichbar ist nicht exposed sein. Wenn ein Zugriff von außerhalb des Heimnetzwerks erwünscht ist, sollte das mit VPN Lösungen wie [WireGuard](https://www.wireguard.com/) ermöglicht werden.
